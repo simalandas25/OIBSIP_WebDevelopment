@@ -1,11 +1,12 @@
-Project Name: Portfolio
+Project Name: Temperature Converter
 
 Objective:
-To create a personal portfolio website.
+To convert temperature between Celsius, Fahrenheit and Kelvin.
 
 Tools Used:
 HTML
 CSS
+JavaScript
 
 Outcome:
-Successfully created a portfolio website showing personal information, skills and projects.
+Successfully created a temperature converter with input validation and multiple conversion options.

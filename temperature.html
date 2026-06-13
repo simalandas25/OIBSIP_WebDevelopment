@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Temperature Converter</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #dee9d3;
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        .container {
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        input,
+        select {
+            width: 80%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: rgb(7, 165, 33);
+            color: white;
+            border: none;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 20px;
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Temperature Converter</h2>
+
+        <input type="text" id="temp" placeholder="Enter Temperature">
+
+        <br>
+
+        <select id="conversion">
+            <option value="CF">Celsius to Fahrenheit</option>
+            <option value="FC">Fahrenheit to Celsius</option>
+            <option value="CK">Celsius to Kelvin</option>
+            <option value="KC">Kelvin to Celsius</option>
+        </select>
+
+        <br>
+
+        <button onclick="convertTemp()">Convert</button>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script>
+
+        function convertTemp() {
+
+            let temp = document.getElementById("temp").value;
+            let type = document.getElementById("conversion").value;
+
+            if (temp === "" || isNaN(temp)) {
+                document.getElementById("result").innerHTML =
+                    "Please enter a valid number";
+                return;
+            }
+
+            temp = parseFloat(temp);
+
+            let answer;
+
+            if (type === "CF") {
+                answer = (temp * 9 / 5) + 32;
+                document.getElementById("result").innerHTML =
+                    answer.toFixed(2) + " °F";
+            }
+            else if (type === "FC") {
+                answer = (temp - 32) * 5 / 9;
+                document.getElementById("result").innerHTML =
+                    answer.toFixed(2) + " °C";
+            }
+            else if (type === "CK") {
+                answer = temp + 273.15;
+                document.getElementById("result").innerHTML =
+                    answer.toFixed(2) + " K";
+            }
+            else {
+                answer = temp - 273.15;
+                document.getElementById("result").innerHTML =
+                    answer.toFixed(2) + " °C";
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
