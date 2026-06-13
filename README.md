@@ -1,11 +1,11 @@
-Project Name: Landing Page
+Project Name: Portfolio
 
 Objective:
-To create a responsive landing page using HTML and CSS.
+To create a personal portfolio website.
 
 Tools Used:
 HTML
 CSS
 
 Outcome:
-Successfully created a landing page with navigation bar, content section and footer.
+Successfully created a portfolio website showing personal information, skills and projects.
